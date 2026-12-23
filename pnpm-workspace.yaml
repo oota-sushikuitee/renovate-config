@@ -5,6 +5,7 @@ allowBuilds:
   re2: false
 overrides:
   css-what@6: 8.1.0
+  domutils@3: 4.1.0
   glob@10: 14.0.6
   glob@13: 14.0.6
   minimatch@9: 11.0.10
