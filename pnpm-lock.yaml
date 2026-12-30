@@ -176,7 +176,7 @@ overrides:
   domutils@3: 4.1.0
   glob@10: 14.0.6
   glob@13: 14.0.6
-  minimatch@9: 11.0.10
+  minimatch@9: 11.0.25
   minimatch@10: 11.0.10
 
 importers:
@@ -2067,6 +2067,7 @@ packages:
   renovate@44.264.1:
     resolution: {integrity: sha512-7NX/VgFJqoN8s8Yau4zuyM50ORrbzL81AR2YHHKphF5HuvNMeBhSgBCK98V9n8y3l+ABKKr9NPv6Vjr1YnqJdg==}
     engines: {node: ^24.11.0 || ^26.13.0, pnpm: ^11.0.0}
+    deprecated: Renovate versions older than the latest major version are unsupported
     hasBin: true
 
   require-directory@2.1.1:
