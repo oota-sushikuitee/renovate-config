@@ -10,3 +10,5 @@ overrides:
   glob@13: 15.0.14
   minimatch@9: 11.0.25
   minimatch@10: 11.0.25
+  tar@7: 8.2.4
+  tar@8: 8.2.4
